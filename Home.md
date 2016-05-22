@@ -3,5 +3,6 @@
 ## Installation des composants GPG lasted Version
 
 `$ git clone git://git.gnupg.org/gnupg.git`<br>
-`$ cd gnupg`
-`$ ./autogen.sh`
+`$ cd gnupg`<br>
+`$ ./autogen.sh`<br> 
+`$ sudo ./configure --sysconfdir=/etc --enable-maintainer-mode  && sudo make`<br> 
