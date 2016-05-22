@@ -4,7 +4,8 @@
 OS:
 Version :
 
-## Pré-Requis :
+## Pré-Requis
+`$ sudo apt-get install transfig`
 
 
 ## Installation des composants GPG lasted Version
