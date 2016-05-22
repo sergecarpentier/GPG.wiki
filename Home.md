@@ -1,4 +1,11 @@
-# Configuration du domaine VAULT QubesOS
+# GPG
+## Informations environnement
+
+OS:
+Version :
+
+## Pré-Requis :
+
 
 ## Installation des composants GPG lasted Version
 
