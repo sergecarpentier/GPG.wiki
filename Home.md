@@ -2,4 +2,4 @@
 
 ## Installation des composants GPG lasted Version
 
-`Test`
+`$ git clone git://git.gnupg.org/gnupg.git`
