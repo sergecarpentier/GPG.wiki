@@ -2,7 +2,8 @@
 ## Informations environnement
 
 http://safecurves.cr.yp.to/ <br>
-https://blog.effigies.us/ssh-authentication-with-openpgp/
+https://blog.effigies.us/ssh-authentication-with-openpgp/<br>
+http://www.bootc.net/archives/2013/06/09/my-perfect-gnupg-ssh-agent-setup/<br>
 
 ## Pré-Requis
 `$ sudo apt-get install transfig`
