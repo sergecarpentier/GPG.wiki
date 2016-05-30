@@ -1,8 +1,7 @@
 # GPG
 ## Informations environnement
 
-OS:
-Version :
+http://safecurves.cr.yp.to/
 
 ## Pré-Requis
 `$ sudo apt-get install transfig`
