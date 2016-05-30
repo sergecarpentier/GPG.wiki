@@ -14,3 +14,7 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `$ cd gnupg`<br>
 `$ ./autogen.sh`<br> 
 `$ sudo ./configure --sysconfdir=/etc --enable-maintainer-mode  && sudo make`<br> 
+
+## Création des clés
+
+`$ gpg --expert --gen-key`
