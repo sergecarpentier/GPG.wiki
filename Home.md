@@ -94,3 +94,5 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `      Key fingerprint = `_**887F 19EE 708B 0ED9 24E6  9606 A92A 5FE9 8241 0E09**_<br>
 ` uid                ` _**John Cisco john.cisco@acme.tld**_<br>
 ` sub   `_**4096R/DC66D95D**_ 2016-05-30`<br>
+
+## Ajout des sous clés de Signature et d'Authentification
