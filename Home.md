@@ -96,3 +96,15 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 ` sub   `_**4096R/DC66D95D**_ 2016-05-30`<br>
 
 ## Ajout des sous clés de Signature et d'Authentification
+
+`[user@work-fed23 ~]$ gpg --expert --edit-key 82410E09`<br>
+`gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.`<br>
+`This is free software: you are free to change and redistribute it.`<br>
+`There is NO WARRANTY, to the extent permitted by law.`<br>
+<br>
+`Secret key is available.`<br>
+<br>
+`pub  4096R/82410E09  created: 2016-05-30  expires: never       usage: SC  `<br>
+                     `trust: ultimate      validity: ultimate`<br>
+`sub  4096R/DC66D95D  created: 2016-05-30  expires: never       usage: E   `<br>
+`[ultimate] (1). John Cisco <john.cisco@acme.tld>`<br>
