@@ -17,7 +17,7 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 
 ## Création des clés
 
-`[user@work-fed23 bin]$ gpg --expert --gen-key`<br>
+`[user@work-fed23 bin]$ _**gpg --expert --gen-key**_`<br>
  `gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.`<br>
  `This is free software: you are free to change and redistribute it.`<br>
  `There is NO WARRANTY, to the extent permitted by law.`<br>
