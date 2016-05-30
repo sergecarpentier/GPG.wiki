@@ -92,5 +92,5 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 ` gpg: depth: 0  valid:   2  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 2u`<br>
 ` pub   `_**4096R/82410E09**_ `2016-05-30`<br>
 `      Key fingerprint = `_**887F 19EE 708B 0ED9 24E6  9606 A92A 5FE9 8241 0E09**_<br>
-` uid`                 _**<John Cisco <john.cisco@acme.tld>**_<br>
+` uid`                 _**John Cisco <john.cisco@acme.tld**_<br>
 ` sub   `_**4096R/DC66D95D**_ 2016-05-30`<br>
