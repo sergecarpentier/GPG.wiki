@@ -90,7 +90,7 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 ` gpg: public key of ultimately trusted key 60BEB820 not found`<br>
 ` gpg: 3 marginal(s) needed, 1 complete(s) needed, PGP trust model`<br>
 ` gpg: depth: 0  valid:   2  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 2u`<br>
-` pub   4096R/82410E09 2016-05-30`<br>
-`      Key fingerprint = 887F 19EE 708B 0ED9 24E6  9606 A92A 5FE9 8241 0E09`<br>
-` uid                  John Cisco <john.cisco@acme.tld>`<br>
-` sub   4096R/DC66D95D 2016-05-30`<br>
+` pub   `_**4096R/82410E09**_ `2016-05-30`<br>
+`      Key fingerprint = `_**887F 19EE 708B 0ED9 24E6  9606 A92A 5FE9 8241 0E09**_<br>
+` uid`                 _**<John Cisco <john.cisco@acme.tld>**_<br>
+` sub   `_**4096R/DC66D95D**_ 2016-05-30`<br>
