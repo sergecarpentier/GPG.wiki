@@ -173,3 +173,85 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `[ultimate] (1). John Cisco <john.cisco@acme.tld>`<br>
 
 ### Clé d'Authentification
+<br>
+`gpg>` **addkey** <br>
+`Key is protected.`<br>
+<br>
+`You need a passphrase to unlock the secret key for`<br>
+`user: "John Cisco <john.cisco@acme.tld>"`<br>
+`4096-bit RSA key, ID 82410E09, created 2016-05-30`<br>
+<br>
+`Please select what kind of key you want:`<br>
+   `(3) DSA (sign only)`<br>
+   `(4) RSA (sign only)`<br>
+   `(5) Elgamal (encrypt only)`<br>
+   `(6) RSA (encrypt only)`<br>
+   `(7) DSA (set your own capabilities)`<br>
+   `(8) RSA (set your own capabilities)`<br>
+`Your selection?` **8**<br>
+<br>
+`Possible actions for a RSA key: Sign Encrypt Authenticate `<br>
+`Current allowed actions:` _Sign Encrypt_ <br>
+<br>
+   `(S) Toggle the sign capability`<br>
+   `(E) Toggle the encrypt capability`<br>
+   `(A) Toggle the authenticate capability`<br>
+   `(Q) Finished`<br>
+<br>
+`Your selection?` **S**<br>
+<br>
+`Possible actions for a RSA key: Sign Encrypt Authenticate `<br>
+`Current allowed actions:` _Encrypt_ <br>
+<br>
+   `(S) Toggle the sign capability`<br>
+   `(E) Toggle the encrypt capability`<br>
+   `(A) Toggle the authenticate capability`<br>
+   `(Q) Finished`<br>
+<br>
+`Your selection?` **E**<br>
+<br>
+`Possible actions for a RSA key: Sign Encrypt Authenticate `<br>
+`Current allowed actions: `<br>
+<br>
+   `(S) Toggle the sign capability`<br>
+   `(E) Toggle the encrypt capability`<br>
+   `(A) Toggle the authenticate capability`<br>
+   `(Q) Finished`
+<br>
+`Your selection?` **A**<br>
+<br>
+`Possible actions for a RSA key: Sign Encrypt Authenticate `<br>
+`Current allowed actions:` _Authenticate_ <br>
+<br>
+   `(S) Toggle the sign capability`<br>
+   `(E) Toggle the encrypt capability`<br>
+   `(A) Toggle the authenticate capability`<br>
+   `(Q) Finished`<br>
+<br>
+`Your selection?` **Q**<br>
+`RSA keys may be between 1024 and 4096 bits long.`<br>
+`What keysize do you want? (2048)` **4096**<br>
+`Requested keysize is 4096 bits`<br>
+`Please specify how long the key should be valid.`<br>
+         `0 = key does not expire`<br>
+      `<n>  = key expires in n days`<br>
+      `<n>w = key expires in n weeks`<br>
+      `<n>m = key expires in n months`<br>
+      `<n>y = key expires in n years`<br>
+`Key is valid for? (0)` **0**<br>
+`Key does not expire at all`<br>
+`Is this correct? (y/N)` **y**<br>
+`Really create? (y/N)` **y**<br>
+`We need to generate a lot of random bytes. It is a good idea to perform`<br>
+`some other action (type on the keyboard, move the mouse, utilize the`<br>
+`disks) during the prime generation; this gives the random number`<br>
+`generator a better chance to gain enough entropy.`<br>
+`......+++++`<br>
+`+++++`<br>
+<br>
+`pub  4096R/82410E09  created: 2016-05-30  expires: never       usage:` **SC** <br>
+                     `trust: ultimate      validity: ultimate`<br>
+`sub  4096R/DC66D95D  created: 2016-05-30  expires: never       usage:` **E**   <br>
+`sub  4096R/57F0456C  created: 2016-05-30  expires: never       usage:` **S**   <br>
+`sub  4096R/CEA5CE49  created: 2016-05-30  expires: never       usage:` **A**   <br>
+`[ultimate] (1). John Cisco <john.cisco@acme.tld>`<br>
