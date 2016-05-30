@@ -108,3 +108,5 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
                      `trust: ultimate      validity: ultimate`<br>
 `sub  4096R/DC66D95D  created: 2016-05-30  expires: never       usage:` **E**   <br>
 `[ultimate] (1). John Cisco <john.cisco@acme.tld>`<br>
+
+### Clé de Signature
