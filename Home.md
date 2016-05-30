@@ -15,9 +15,9 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `$ ./autogen.sh`<br> 
 `$ sudo ./configure --sysconfdir=/etc --enable-maintainer-mode  && sudo make`<br> 
 
-## Création des clés
+## Création d'un jeu de clés
 
-`[user@work-fed23 bin]$` _**gpg --expert --gen-key**_ <br>
+`[user@work-fed23 bin]$` **gpg --expert --gen-key**<br>
  `gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.`<br>
  `This is free software: you are free to change and redistribute it.`<br>
  `There is NO WARRANTY, to the extent permitted by law.`<br>
@@ -31,15 +31,15 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `   (7) DSA (set your own capabilities)`<br>
 `   (8) RSA (set your own capabilities)`<br>
 <br>
-` Your selection? 1`<br>
+` Your selection?` **1**<br>
 <br>
 ` RSA keys may be between 1024 and 4096 bits long.`<br>
-` What keysize do you want? (2048) 4096`<br>
+` What keysize do you want? (2048)` **4096**<br>
 <br>
 ` Requested keysize is 4096 bits`<br>
 <br>
 ` RSA keys may be between 1024 and 4096 bits long.`<br>
-` What keysize do you want for the subkey? (2048) 4096`<br>
+` What keysize do you want for the subkey? (2048)` **4096**<br>
 <br>
 ` Requested keysize is 4096 bits`<br>
 <br>
@@ -50,22 +50,22 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `      <n>m = key expires in n months`<br>
 `      <n>y = key expires in n years`<br>
 <br>
-` Key is valid for? (0) 0`<br>
+` Key is valid for? (0)` **0**<br>
 ` Key does not expire at all`<br>
 <br>
-` Is this correct? (y/N) y`<br>
+` Is this correct? (y/N)` **y**<br>
 <br>
 ` You need a user ID to identify your key; the software constructs the user ID`<br>
 ` from the Real Name, Comment and Email Address in this form:`<br>
 `     "Heinrich Heine (Der Dichter) <heinrichh@duesseldorf.de>"`<br>
 <br>
-` Real name: Serge Carpentier`<br>
-` Email address: serge.carpentier.pratic@notaires.fr`<br>
+` Real name: `**John Cisco**<br>
+` Email address:` **john.cisco@acme.tld**<br>
 ` Comment: `<br>
 ` You selected this USER-ID:`<br>
-`     "Serge Carpentier <serge.carpentier.pratic@notaires.fr>"`<br>
+`    ` "_John Cisco <john.cisco@acme.tld>_"<br>
 <br>
-` Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit? o`<br>
+` Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit?` **o**<br>
 <br>
 ` You need a Passphrase to protect your secret key.`<br>
  <br>
