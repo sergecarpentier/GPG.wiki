@@ -172,3 +172,5 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 `sub  4096R/DC66D95D  created: 2016-05-30  expires: never       usage:` **E**   <br>
 `sub  4096R/57F0456C  created: 2016-05-30  expires: never       usage:` **S**   <br>
 `[ultimate] (1). John Cisco <john.cisco@acme.tld>`<br>
+
+### Clé d'Authentification
