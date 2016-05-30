@@ -83,14 +83,14 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 ` .+++++`<br>
 ` ......+++++`<br>
 <br>
-` gpg: key DFBBF99D marked as ultimately trusted`<br>
+` gpg: key 82410E09 marked as ultimately trusted`<br>
 ` public and secret key created and signed.`<br>
  <br>
 ` gpg: checking the trustdb`<br>
 ` gpg: public key of ultimately trusted key 60BEB820 not found`<br>
 ` gpg: 3 marginal(s) needed, 1 complete(s) needed, PGP trust model`<br>
 ` gpg: depth: 0  valid:   2  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 2u`<br>
-` pub   4096R/DFBBF99D 2016-05-30`<br>
-`      Key fingerprint = 9147 BECF 4727 8D97 93FF  D13E F8F5 557E DFBB F99D`<br>
-` uid                  Serge Carpentier <serge.carpentier.pratic@notaires.fr>`<br>
-` sub   4096R/24A2D692 2016-05-30`<br>
+` pub   4096R/82410E09 2016-05-30`<br>
+`      Key fingerprint = 887F 19EE 708B 0ED9 24E6  9606 A92A 5FE9 8241 0E09`<br>
+` uid                  John Cisco <john.cisco@acme.tld>`<br>
+` sub   4096R/DC66D95D 2016-05-30`<br>
