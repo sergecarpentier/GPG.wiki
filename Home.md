@@ -17,12 +17,12 @@ https://blog.effigies.us/ssh-authentication-with-openpgp/
 
 ## Création des clés
 
-> `[user@work-fed23 bin]$ gpg --expert --gen-key
-gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.
-This is free software: you are free to change and redistribute it.
-There is NO WARRANTY, to the extent permitted by law.
-
-Please select what kind of key you want:
+`[user@work-fed23 bin]$ gpg --expert --gen-key
+ gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.
+ This is free software: you are free to change and redistribute it.
+ There is NO WARRANTY, to the extent permitted by law.
+ 
+ Please select what kind of key you want:
    (1) RSA and RSA (default)
    (2) DSA and Elgamal
    (3) DSA (sign only)
