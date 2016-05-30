@@ -1,7 +1,7 @@
 # GPG
 ## Informations environnement
 
-http://safecurves.cr.yp.to/</br>
+http://safecurves.cr.yp.to/ <br>
 https://blog.effigies.us/ssh-authentication-with-openpgp/
 
 ## Pré-Requis
